@@ -1,0 +1,14 @@
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.idea/
+.vscode/
+
